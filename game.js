@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-const fs = require("fs");
-const path = require("path");
-const os = require("os");
-const https = require("https");
-const http = require("http");
-const util = require("util");
+import fs from "fs";
+import path from "path";
+import os from "os";
+import https from "https";
+import http from "http";
+import { promisify } from "util";
 
-const sleep = util.promisify(setTimeout);
+const sleep = promisify(setTimeout);
 const CONCURRENCY = 5;
 const TIMEOUT = 5000;
 

@@ -21,4 +21,4 @@
 
 ### 🔹 方式一：全局安装
 ```bash
-npm install -g game-check
+npm install -g @usename-wang/game-subdomain-checker
