@@ -1,0 +1,17 @@
+{
+  "name": "game-check",
+  "version": "1.0.0",
+  "description": "批量检测 game.xxx.com 子域是否可访问的小工具",
+  "main": "game.js",
+  "bin": {
+    "game-check": "./game.js"
+  },
+  "keywords": [
+    "subdomain",
+    "checker",
+    "game",
+    "tools"
+  ],
+  "author": "wdj",
+  "license": "MIT"
+}

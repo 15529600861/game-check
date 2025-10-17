@@ -1,0 +1,14 @@
+[
+  {
+    "domain": "zorgonplay.com",
+    "url": "https://game.zorgonplay.com",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "domain": "islandenjoy.com",
+    "url": "https://game.islandenjoy.com",
+    "status": 200,
+    "ok": true
+  }
+]
